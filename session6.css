@@ -1,0 +1,129 @@
+/* div{
+    background-color: red;
+    width: 100px;
+    /* height: px; */
+    /* border: 2px solid rgb(0, 0, 0); */
+    /* color: white; */
+    /* text-align: center; */
+    /* padding: 10px;
+    margin: 50px; */
+    /* padding: 10px 10px 10px 10px; top right bottom left  */
+    /* margin: 50px 400px; top and bottom right and left */
+    /* transition: 0.5s; */
+    /* font-family: Arial, Helvetica, sans-serif;  */ 
+/* }
+div:hover{
+    background-color: blue;
+    cursor: pointer;
+    border: none;
+    box-shadow: 2px 2px 5px black;
+    cursor: pointer;
+    color: rgb(0, 0, 0);
+}
+
+body{
+    background-color: rgb(255, 255, 255);
+    color: rgb(255, 255, 255);
+}
+
+.transition a{
+    text-decoration: none;
+    color: white;
+    transition: 0.5s;
+} */
+
+div {
+    background-color: red;
+    width: 35px;
+    height: 35px;
+    text-align: center;
+    animation-name: anim;
+    animation-duration: 4s;
+    animation-delay: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-direction: alternate-reverse;
+    animation-play-state: paused;
+}
+
+div a{
+    text-decoration: none;
+    color: rgb(255, 0, 0);
+    font-size: 8px;
+}
+
+div:hover{
+    animation-play-state: paused;
+    cursor: pointer;
+    background-color: rgb(255, 0, 0);
+     color: white; 
+    /* font-size: 10px; */
+    /* font-weight: bold; */
+    box-shadow: 2px 2px 5px black;
+    transition: 0s;
+    /* text-shadow: 2px 2px 5px black; */
+}
+
+@keyframes anim{
+    0%{
+        translate: 0 0;
+    }
+    25%{
+        translate: 0 1200px;
+        rotate: 360deg;
+    }
+    50%{
+        translate: 1200px 400px;
+    }
+    75%{
+        translate: 1200px 0;
+    }
+    100%{
+        translate: 0 0;
+    }
+}
+
+/* @keyframes anim{
+    100%{
+        width: 900px;
+        border-color: aquamarine;
+    }
+    75%{
+        width: 475px;
+        border-color: yellow;
+    }
+    50%{
+        width: 250px;
+        border-color: orange;
+    }
+    25%{
+        width: 125px;
+        border-color: red;
+    }
+    0%{
+        width: 36px;
+        border-color: black;
+    }
+} */
+
+/* ul{
+    list-style-type: square;
+} */
+
+/* 
+padding الفراغ الداخلي بين المحتوى وحدود العنصر
+margin الفراغ الخارجي بين العنصر والعناصر المجاورة له
+border حدود العنصر
+box-shadow الظل حول العنصر
+text-decoration ازالة الخط السفلي من الروابط
+font-family نوع الخط
+transition تأثير الحركة عند التفاعل مع العنصر
+linear نوع الحركة
+ease-in-out نوع الحركة
+ease-in نوع الحركة
+ease-out نوع الحركة
+cubic-bezier نوع الحركة
+animation تأثير الحركة المستمر للعنصر
+keyframes اطار الحركة
+hover تأثير عند مرور الماوس على العنصر
+*/
